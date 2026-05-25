@@ -6,10 +6,9 @@
 
 <h2 align="center">Hey there!</h2>
 
-dimas here! i'm a software engineer from indonesia. i work with javaScript, python, and go, specializing in AI software development, robotics, and intelligent systems. i enjoy building smart applications, experimenting with automation, and creating tech that can think and interact with the world.
+dims is here!! i'm a software engineer from Indonesia working with javaScript, python, and go. i specialize in AI software development, robotics, and intelligent systems, and I love building applications that can actually think and interact with the world.
 
-i don't consider myself particularly special yet, but I hope to change that in the future.
-my hobbies include watching anime, reading, and listening to music!
+i wouldn't call myself exceptional just yet, but that's exactly what I'm working toward. Outside of code, you'll probably find me deep in an anime series, lost in a good book, or zoning out to music.
 
 <h2>About me</h2>
 
