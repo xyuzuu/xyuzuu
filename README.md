@@ -16,7 +16,7 @@ i’m still learning and improving every day, but that’s part of the fun. outs
 root@dimslolih: ~/xyuzuu (main)$ fastfetch
 ```
 
-<img align="left" src="https://raw.githubusercontent.com/xyuzuu/database/master/uploads/2317.jpg" width="130px"/>
+<img align="left" src="https://codeberg.org/xyuzuu/database/raw/branch/master/uploads/2317.jpg" width="130px"/>
 
 ```yaml
 My Profile
