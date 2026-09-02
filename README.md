@@ -6,7 +6,7 @@
 
 <h2 align="center">Hey there!</h2>
 
-dims here!! i’m a software engineer from Indonesia who works with JavaScript, Python, and Go. most of the time, i build things around AI, robotics, and intelligent systems. basically, i like creating apps that can think, learn, and interact with the world in interesting ways.
+dims here!! i’m a programing from indonesia who works with JavaScript, Python, and Go. most of the time, i build things around AI, robotics, and intelligent systems. basically, i like creating apps that can think, learn, and interact with the world in interesting ways.
 
 i’m still learning and improving every day, but that’s part of the fun. outside of coding, you’ll probably find me watching anime, reading random books, or just getting lost in music for hours.
 
