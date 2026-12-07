@@ -40,10 +40,10 @@ Hobbies: Watching Anime, Reading, Listening Music.
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xyuzuu&layout=compact&langs_count=8&theme=dark" alt="GitHub Stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xyuzuu&theme=github_dark" alt="Top Langs" />
     </td>
     <td>
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=xyuzuu&show_icons=true&include_all_commits=true&count_private=true&theme=dark" alt="Top Langs" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xyuzuu&theme=github_dark" alt="GitHub Stats" />
     </td>
   </tr>
 </table>
